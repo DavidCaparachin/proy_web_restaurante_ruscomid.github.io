@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto — Ruscomid · Surco, Lima</title>
+<meta name="description" content="Escríbenos, llámanos o visítanos. Ruscomid en Av. Primavera 1345, Santiago de Surco, Lima.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="header-side left">Est. MMXVIII · Surco, Lima</div>
+    <a href="index.html" class="logo" aria-label="Ruscomid · Inicio">
+      RUSCOMID
+      <small>Cocina de altura</small>
+    </a>
+    <div class="header-side right">
+      <a href="reservas.html">Reservar</a>
+    </div>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-principal" class="nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="carta.html">Carta</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="galeria.html">Galería</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container grid">
+      <div class="col-l">§ 06 — Contacto</div>
+      <h1><span class="italic">Hablemos.</span></h1>
+      <div class="col-r">Surco<br>Lima, Perú</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-meta reveal">
+          <div class="contact-block">
+            <h3>Dirección</h3>
+            <p>Av. Primavera 1345<br>Santiago de Surco<br>Lima 15023, Perú</p>
+          </div>
+          <div class="contact-block">
+            <h3>Reservas</h3>
+            <p><a href="tel:+5116284712">+51 1 628 4712</a><br>
+               <a href="https://wa.me/51987412308">WhatsApp · +51 987 412 308</a><br>
+               <a href="mailto:reservas@ruscomid.pe">reservas@ruscomid.pe</a></p>
+          </div>
+          <div class="contact-block">
+            <h3>Prensa &amp; eventos</h3>
+            <p><a href="mailto:prensa@ruscomid.pe">prensa@ruscomid.pe</a><br>
+               <a href="mailto:eventos@ruscomid.pe">eventos@ruscomid.pe</a></p>
+          </div>
+          <div class="contact-block">
+            <h3>Horario de oficina</h3>
+            <p>Lunes a viernes · 10:00 / 18:00</p>
+          </div>
+
+          <div class="map">
+            <iframe
+              title="Mapa · Av. Primavera 1345, Surco"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-76.99%2C-12.13%2C-76.97%2C-12.10&amp;layer=mapnik&amp;marker=-12.117%2C-76.982">
+            </iframe>
+            <div class="map-pin">
+              <strong style="font-family:var(--ff-display);font-style:normal;font-weight:500">Ruscomid</strong><br>
+              Av. Primavera 1345 · Surco
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal d1">
+          <span class="eyebrow">Envíanos un mensaje</span>
+          <h2>¿En qué<br><span class="italic">te ayudamos?</span></h2>
+          <p class="lede">Para reservas de mesa utiliza el formulario de <a href="reservas.html" style="color:var(--terracota);border-bottom:1px solid var(--terracota)">reservas</a>. Este formulario es para consultas generales, prensa, alianzas o eventos privados.</p>
+
+          <form id="form-contacto" novalidate style="margin-top:1.5rem">
+            <div class="form-row">
+              <div class="field">
+                <label for="c-nombre">Nombre</label>
+                <input id="c-nombre" name="nombre" type="text" required autocomplete="name">
+                <span class="error">Necesitamos tu nombre.</span>
+              </div>
+              <div class="field">
+                <label for="c-email">Correo</label>
+                <input id="c-email" name="email" type="email" required autocomplete="email">
+                <span class="error">Revisa el correo.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="c-asunto">Asunto</label>
+                <select id="c-asunto" name="asunto" required>
+                  <option value="">— Elegir —</option>
+                  <option>Consulta general</option>
+                  <option>Evento privado</option>
+                  <option>Prensa y comunicación</option>
+                  <option>Alianzas</option>
+                  <option>Trabaja con nosotros</option>
+                </select>
+                <span class="error">Selecciona un asunto.</span>
+              </div>
+              <div class="field">
+                <label for="c-tel">Teléfono (opcional)</label>
+                <input id="c-tel" name="telefono" type="tel" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-row single">
+              <div class="field">
+                <label for="c-mensaje">Mensaje</label>
+                <textarea id="c-mensaje" name="mensaje" rows="5" required placeholder="Cuéntanos en qué podemos ayudarte."></textarea>
+                <span class="error">Escríbenos un mensaje.</span>
+              </div>
+            </div>
+
+            <div class="form-foot">
+              <p class="form-note">Te contestamos en un máximo de 48 horas laborables.</p>
+              <button class="btn" type="submit">Enviar mensaje <span class="arrow">→</span></button>
+            </div>
+
+            <div id="contacto-success" class="form-success" role="status" aria-live="polite">
+              <h3>Mensaje recibido.</h3>
+              <p>Gracias por escribirnos. Te responderemos cuanto antes.</p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule container" style="max-width:var(--maxw)">
+
+  <!-- Cómo llegar -->
+  <section>
+    <div class="container">
+      <div class="editorial">
+        <div class="editorial-head reveal">
+          <span class="section-num">§ 01 — Cómo llegar</span>
+          <h2>La casa<br><span class="italic">por dentro.</span></h2>
+        </div>
+        <div class="reveal d1" style="display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem">
+          <div>
+            <h3 style="font-size:1.3rem;font-style:italic;color:var(--terracota)">— En auto</h3>
+            <p style="font-family:var(--ff-display);font-weight:300;font-size:1.05rem;line-height:1.55">Valet parking gratuito para comensales, frente a la entrada principal sobre Av. Primavera.</p>
+          </div>
+          <div>
+            <h3 style="font-size:1.3rem;font-style:italic;color:var(--terracota)">— En taxi</h3>
+            <p style="font-family:var(--ff-display);font-weight:300;font-size:1.05rem;line-height:1.55">Indica “Ruscomid, Av. Primavera con Velazco Astete”. Desde Miraflores son unos 15 minutos.</p>
+          </div>
+          <div>
+            <h3 style="font-size:1.3rem;font-style:italic;color:var(--terracota)">— En Metropolitano / bus</h3>
+            <p style="font-family:var(--ff-display);font-weight:300;font-size:1.05rem;line-height:1.55">Estación Ayacucho + 10 minutos caminando por Av. Primavera hasta la casa.</p>
+          </div>
+          <div>
+            <h3 style="font-size:1.3rem;font-style:italic;color:var(--terracota)">— A pie</h3>
+            <p style="font-family:var(--ff-display);font-weight:300;font-size:1.05rem;line-height:1.55">Barrio del Chacarilla: la casa es la única con fachada de cal blanca y puerta de madera oscura.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span class="big-mark" aria-hidden="true">Rusco<em>mid</em>.</span>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Visítanos</h4>
+        <p>Av. Primavera 1345<br>Santiago de Surco<br>Lima 15023, Perú</p>
+      </div>
+      <div class="footer-col">
+        <h4>Horario</h4>
+        <ul>
+          <li>Martes — Sábado</li>
+          <li>12:30 — 15:30 / 19:30 — 23:30</li>
+          <li>Domingo · 12:30 — 16:00</li>
+          <li>Lunes — cerrado</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+5116284712">+51 1 628 4712</a></li>
+          <li><a href="https://wa.me/51987412308">WhatsApp · +51 987 412 308</a></li>
+          <li><a href="mailto:reservas@ruscomid.pe">reservas@ruscomid.pe</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <ul>
+          <li><a href="#">Instagram · @ruscomid</a></li>
+          <li><a href="#">Facebook · Ruscomid</a></li>
+          <li><a href="reservas.html">Reservas online</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Ruscomid · Todos los derechos reservados</span>
+      <span><a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

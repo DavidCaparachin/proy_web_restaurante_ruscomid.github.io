@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservas — Ruscomid · Surco, Lima</title>
+<meta name="description" content="Reserva tu mesa en Ruscomid. Formulario online, confirmación inmediata. Treinta y dos cubiertos por servicio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="header-side left">Est. MMXVIII · Surco, Lima</div>
+    <a href="index.html" class="logo" aria-label="Ruscomid · Inicio">
+      RUSCOMID
+      <small>Cocina de altura</small>
+    </a>
+    <div class="header-side right">
+      <a href="reservas.html">Reservar</a>
+    </div>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-principal" class="nav" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="carta.html">Carta</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="galeria.html">Galería</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container grid">
+      <div class="col-l">§ 04 — Mesa</div>
+      <h1><span class="italic">Tu</span> reserva</h1>
+      <div class="col-r">32 cubiertos<br>por servicio</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="reserv-grid">
+
+        <!-- Panel informativo -->
+        <aside class="reserv-info reveal">
+          <span class="eyebrow" style="color:var(--dorado-claro)">Antes de reservar</span>
+          <h2>Unas<br><span class="italic">indicaciones.</span></h2>
+          <p class="lede">La casa tiene treinta y dos cubiertos por turno. Conviene reservar con al menos cuarenta y ocho horas de antelación.</p>
+
+          <dl>
+            <dt>Horario</dt>
+            <dd>Mar–Sáb · 12:30 / 15:30<br>Mar–Sáb · 19:30 / 23:30<br>Dom · 12:30 / 16:00</dd>
+
+            <dt>Capacidad</dt>
+            <dd>De 1 a 8 comensales por mesa.<br>Grupos mayores a 9 por teléfono.</dd>
+
+            <dt>Menú</dt>
+            <dd>Ofrecemos carta y menú degustación de nueve tiempos. Se elige en la mesa.</dd>
+
+            <dt>Alergias</dt>
+            <dd>Dinos en la reserva. Trabajamos con cocina abierta, no podemos garantizar trazas cero.</dd>
+
+            <dt>Niños</dt>
+            <dd>Bienvenidos a partir de 10 años.</dd>
+
+            <dt>Cancelación</dt>
+            <dd>Sin coste hasta 24 h antes. Después, cargo de S/ 80 por comensal.</dd>
+          </dl>
+        </aside>
+
+        <!-- Formulario -->
+        <div class="reveal d1">
+          <span class="eyebrow">Reservar mesa</span>
+          <h2>Completa los<br><span class="italic">datos.</span></h2>
+
+          <form id="form-reserva" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="r-nombre">Nombre y apellido</label>
+                <input id="r-nombre" name="nombre" type="text" required autocomplete="name" placeholder="Ej. María Álvarez">
+                <span class="error">Necesitamos tu nombre.</span>
+              </div>
+              <div class="field">
+                <label for="r-email">Correo</label>
+                <input id="r-email" name="email" type="email" required autocomplete="email" placeholder="tu@correo.com">
+                <span class="error">Revisa el correo.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="r-tel">Teléfono</label>
+                <input id="r-tel" name="telefono" type="tel" required autocomplete="tel" placeholder="+51 ...">
+                <span class="error">Necesitamos un teléfono de contacto.</span>
+              </div>
+              <div class="field">
+                <label for="r-personas">Comensales</label>
+                <select id="r-personas" name="personas" required>
+                  <option value="">— Elegir —</option>
+                  <option value="1">1 persona</option>
+                  <option value="2" selected>2 personas</option>
+                  <option value="3">3 personas</option>
+                  <option value="4">4 personas</option>
+                  <option value="5">5 personas</option>
+                  <option value="6">6 personas</option>
+                  <option value="7">7 personas</option>
+                  <option value="8">8 personas</option>
+                  <option value="9+">9 o más (llamar)</option>
+                </select>
+                <span class="error">Selecciona el número de personas.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="r-fecha">Fecha</label>
+                <input id="r-fecha" name="fecha" type="date" required>
+                <span class="error">Elige una fecha.</span>
+              </div>
+              <div class="field">
+                <label for="r-hora">Hora</label>
+                <select id="r-hora" name="hora" required>
+                  <option value="">— Elegir —</option>
+                  <optgroup label="Almuerzo">
+                    <option>12:30</option>
+                    <option>13:00</option>
+                    <option>13:30</option>
+                    <option>14:00</option>
+                  </optgroup>
+                  <optgroup label="Cena">
+                    <option>19:30</option>
+                    <option>20:00</option>
+                    <option>20:30</option>
+                    <option>21:00</option>
+                    <option>21:30</option>
+                    <option>22:00</option>
+                  </optgroup>
+                </select>
+                <span class="error">Elige una hora.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="r-tipo">Tipo de experiencia</label>
+                <select id="r-tipo" name="tipo">
+                  <option value="carta">Carta — a elección</option>
+                  <option value="deg-largo">Menú degustación · 9 tiempos</option>
+                  <option value="deg-corto">Menú corto · 6 tiempos</option>
+                  <option value="chef">Barra del chef · 10 cubiertos</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="r-ocasion">Ocasión (opcional)</label>
+                <select id="r-ocasion" name="ocasion">
+                  <option value="">Ninguna</option>
+                  <option value="cumple">Cumpleaños</option>
+                  <option value="aniv">Aniversario</option>
+                  <option value="negocios">Comida de negocios</option>
+                  <option value="celebracion">Celebración familiar</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row single">
+              <div class="field">
+                <label for="r-notas">Alergias, intolerancias, preferencias</label>
+                <textarea id="r-notas" name="notas" rows="4" placeholder="Ej. Uno de los comensales es celíaco; preferimos mesa junto a la ventana."></textarea>
+              </div>
+            </div>
+
+            <div class="form-foot">
+              <p class="form-note">Recibirás una confirmación por correo. Si no llega en 24 h, escríbenos a reservas@ruscomid.pe.</p>
+              <button class="btn" type="submit">Solicitar reserva <span class="arrow">→</span></button>
+            </div>
+
+            <div id="reserva-success" class="form-success" role="status" aria-live="polite">
+              <h3>¡Reserva recibida!</h3>
+              <p>Gracias. Te hemos enviado la confirmación.</p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="ornament"><span>✦ ✦ ✦</span></div>
+
+  <section style="padding-block:clamp(2rem,4vw,4rem)">
+    <div class="container" style="text-align:center">
+      <p class="lede" style="margin:0 auto;max-width:50ch">¿Prefieres llamarnos? Nuestro equipo atiende reservas de martes a sábado, de 10:00 a 18:00.</p>
+      <div style="margin-top:1.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+        <a class="btn ghost" href="tel:+5116284712">+51 1 628 4712</a>
+        <a class="btn ghost" href="https://wa.me/51987412308">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span class="big-mark" aria-hidden="true">Rusco<em>mid</em>.</span>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Visítanos</h4>
+        <p>Av. Primavera 1345<br>Santiago de Surco<br>Lima 15023, Perú</p>
+      </div>
+      <div class="footer-col">
+        <h4>Horario</h4>
+        <ul>
+          <li>Martes — Sábado</li>
+          <li>12:30 — 15:30 / 19:30 — 23:30</li>
+          <li>Domingo · 12:30 — 16:00</li>
+          <li>Lunes — cerrado</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+5116284712">+51 1 628 4712</a></li>
+          <li><a href="https://wa.me/51987412308">WhatsApp · +51 987 412 308</a></li>
+          <li><a href="mailto:reservas@ruscomid.pe">reservas@ruscomid.pe</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <ul>
+          <li><a href="#">Instagram · @ruscomid</a></li>
+          <li><a href="#">Facebook · Ruscomid</a></li>
+          <li><a href="reservas.html">Reservas online</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Ruscomid · Todos los derechos reservados</span>
+      <span><a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
